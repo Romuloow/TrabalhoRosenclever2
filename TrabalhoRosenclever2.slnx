@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TrabalhoRosenclever2.Tests/TrabalhoRosenclever2.Tests.csproj" />
+  <Project Path="TrabalhoRosenclever2/TrabalhoRosenclever2.csproj" />
+</Solution>

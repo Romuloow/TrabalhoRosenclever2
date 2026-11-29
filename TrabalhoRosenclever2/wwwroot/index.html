@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urbana · Moda e acessórios</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <div class="aviso">Use o cupom <b>PROMO10</b> e ganhe 10% de desconto na sua compra</div>
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a class="logo" href="/">URBANA</a>
+
+      <nav class="menu">
+        <a href="#produtos">Novidades</a>
+        <a href="#produtos">Roupas</a>
+        <a href="#produtos">Calçados</a>
+        <a href="#produtos">Acessórios</a>
+      </nav>
+
+      <a class="btn-sacola" href="#carrinho" aria-label="Ir para o carrinho">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span id="qtd-carrinho" class="contador">0</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="banner-texto">
+      <p class="banner-etiqueta">Nova coleção</p>
+      <h1>Estilo para todos os dias</h1>
+      <p>Peças básicas, confortáveis e feitas para durar.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section>
+      <div class="secao-titulo">
+        <h2>Destaques</h2>
+        <span>4 produtos</span>
+      </div>
+      <div class="grade" id="produtos"></div>
+    </section>
+
+    <aside class="carrinho" id="carrinho">
+      <h2>Meu carrinho</h2>
+
+      <ul id="lista-itens" class="itens"></ul>
+      <p id="vazio" class="vazio">Seu carrinho está vazio.</p>
+
+      <label class="rotulo" for="cupom">Cupom de desconto</label>
+      <div class="cupom">
+        <input type="text" id="cupom" placeholder="Digite o código">
+        <button id="btn-cupom" class="btn-escuro">Aplicar</button>
+      </div>
+      <p id="mensagem" class="mensagem"></p>
+
+      <div class="resumo">
+        <div class="linha"><span>Subtotal</span><span id="subtotal">R$ 0,00</span></div>
+        <div class="linha desconto"><span>Desconto</span><span id="desconto">- R$ 0,00</span></div>
+        <div class="linha total"><span>Total</span><span id="total">R$ 0,00</span></div>
+      </div>
+
+      <button id="btn-limpar" class="btn-link">Esvaziar carrinho</button>
+    </aside>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <div>
+        <div class="logo logo-claro">URBANA</div>
+        <p>Moda e acessórios para o seu dia a dia.</p>
+      </div>
+      <div>
+        <h4>Ajuda</h4>
+        <p>Trocas e devoluções</p>
+        <p>Formas de pagamento</p>
+        <p>Prazos de entrega</p>
+      </div>
+      <div>
+        <h4>Institucional</h4>
+        <p>Sobre a Urbana</p>
+        <p>Política de privacidade</p>
+        <p>Fale conosco</p>
+      </div>
+    </div>
+    <div class="rodape-base">© 2026 Urbana Moda e Acessórios. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
